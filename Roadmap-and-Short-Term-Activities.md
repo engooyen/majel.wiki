@@ -9,8 +9,8 @@ This page is a brain dump of activities and features for the bots.
 * Monitor the app server performance and cost.
 
 ## Roadmap
-Q4 2022
+### Q4 2022
 
-## Future
+### Future
 * [2d20] Add all the supported 2d20 games.
-* [Majel] Evaluate GM tools and persistent GUI interactios.
+* [Majel] Evaluate GM tools and persistent GUI interactions.
