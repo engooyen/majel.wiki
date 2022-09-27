@@ -11,6 +11,7 @@ This page is a brain dump of activities and features for the bots.
 ## Roadmap
 ### Q4 2022
 * Automated tests.
+* Dev-only commands.
 
 ### Future
 * [2d20] Add all the supported 2d20 games.
